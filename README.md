@@ -6,6 +6,7 @@
 ## 𖤐 ABOUT ME 𖤐
 + Salmon Pink Studio's Co-Founder
 + (COS HARU) Palettework Founder's Team
++ Savi Production's CEO
 
 ## ⛧ LANG ⛧
 + Thai ★★★★★
